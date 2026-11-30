@@ -85,3 +85,18 @@
         text-wrap: balance;
     }
 }
+
+@layer layouot {
+    body {
+        display: grid;
+        place-items: center;
+        font-family: var(--ff-base);
+        font-weight: var(--fw-reg);
+        background-color: var(--clr-neutral-900);
+    }
+
+    main {
+        padding: 1rem;
+        background-color: var(--clr-neutral-950);
+    }
+}
