@@ -107,10 +107,12 @@
     .img-container {
         position: relative;
     }
+
     .card__img {
         border-radius: 0.5rem;
         overflow: hidden;
     }
+
     .card__img-foreground {
         display: grid;
         place-items: center;
@@ -128,4 +130,46 @@
             opacity: 1;
         }
     }
+
+    h1,
+    .author {
+        color: var(--clr-neutral-100);
+    }
+
+    h1 {
+        font-size: var(--fs-base);
+    }
+
+    .card__desc,
+    .clock,
+    .card__author {
+        color: var(--clr-primary-500);
+    }
+
+    .card__desc {
+        font-size: 1rem;
+    }
+
+    article {
+        display: grid;
+        gap: 1.125rem;
+    }
+
+    .card__details,
+    .eth,
+    .clock {
+        display: flex;
+        gap: 0.5rem;
+    }
+
+    .card__details {
+        font-size: 1rem;
+        justify-content: space-between;
+    }
+
+    .eth__price {
+        color: var(--clr-primary-400);
+    }
+   
+    
 }
